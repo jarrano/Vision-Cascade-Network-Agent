@@ -23,7 +23,10 @@ The diagram below illustrates the complete execution loop of the agent. It highl
 ![Agent Architecture Workflow](agent_workflow_diagram.png)
 <img width="5328" height="3372" alt="agent_workflow_diagram" src="https://github.com/user-attachments/assets/0ee6fd26-2ccf-4d66-b34d-65a827872699" />
 
-
+### Why this architecture matters:
+- **Tool 2 (Vision) extracts, Tool 3 (Graphviz) renders:** We do not rely on the LLM to write raw Graphviz code on the fly (which often results in syntax errors). Instead, Tool 2 produces a structured JSON Intermediate Representation (IR), and Tool 3 deterministically renders it.
+- **Agentic Reasoning (The "alt" block):** The agent evaluates the confidence of the vision extraction. It only triggers Tool 1 (Web Search) if it encounters unknown hardware vendors or missing specifications, saving API costs and tokens.
+- **Data Validation:** Before Tool 3 is allowed to render the image, the Agent's JSON is passed through a strict `Pydantic` model to guarantee that the data structure is perfectly valid.
 
 ## ⚙️ How to Run Locally
 
