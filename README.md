@@ -26,7 +26,9 @@ An autonomous, multi-modal AI Agent that reads network diagrams, identifies secu
 ## 📸 Before & After
 
 **Original Network:**
+
 <img width="759" height="358" alt="network_diagram" src="https://github.com/user-attachments/assets/4bd37530-d54e-45a9-bc68-2b310c099c29" />
 
 **AI Redesigned Network:**
+
 <img width="216" height="531" alt="agent_generated_network" src="https://github.com/user-attachments/assets/673979f9-8d84-41a9-bc7f-1ff8dfd0c680" />
