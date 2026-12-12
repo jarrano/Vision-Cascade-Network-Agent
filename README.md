@@ -16,6 +16,14 @@ An autonomous, multi-modal AI Agent that reads network diagrams, identifies secu
 5. **Agent** passes the new JSON to `generate_network_diagram` (Graphviz Tool).
 6. **File System** saves the new `.png` diagram.
 
+## 🏗️ System Architecture
+
+The diagram below illustrates the complete execution loop of the agent. It highlights the separation of concerns between the LLM (the reasoning brain) and deterministic Python tools.
+
+![Agent Architecture Workflow](agent_workflow_diagram.png)<img width="5328" height="3372" alt="vision_cascade_diagram_gpt-4o-mini" src="https://github.com/user-attachments/assets/e220e424-a9ee-4f83-a986-5052c0100a82" />
+
+
+
 ## ⚙️ How to Run Locally
 
 1. **Clone the repository:**
