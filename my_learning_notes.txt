@@ -1,4 +1,4 @@
-Add this to your learning notes:
+IMPORTANT:
 The response['messages'] list is the Agent's brain.
 
 - Every time the model decides to use a tool, you see an AIMessage with tool_calls.
