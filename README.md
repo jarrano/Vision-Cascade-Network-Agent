@@ -20,7 +20,7 @@ An autonomous, multi-modal AI Agent that reads network diagrams, identifies secu
 
 The diagram below illustrates the complete execution loop of the agent. It highlights the separation of concerns between the LLM (the reasoning brain) and deterministic Python tools.
 
-![Agent Architecture Workflow](agent_workflow_diagram.png)
+![Agent Architecture Workflow]
 <img width="5328" height="3372" alt="agent_workflow_diagram" src="https://github.com/user-attachments/assets/0ee6fd26-2ccf-4d66-b34d-65a827872699" />
 
 
