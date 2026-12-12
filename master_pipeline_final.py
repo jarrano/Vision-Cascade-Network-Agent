@@ -34,7 +34,7 @@ def analyze_network_diagram() -> str:
     """Look at the network diagram image and extract the topology as a structured dictionary."""
     print(f"\n   [TOOL EXECUTED: analyze_network_diagram] Reading image...")
     try:
-        with open("network_diagram.png", "rb") as img_file:
+        with open("tests/network_diagram.png", "rb") as img_file:
             b64_image = base64.b64encode(img_file.read()).decode("utf-8")
 
         vision_model = ChatOpenAI(model="gpt-4o-mini")  # Note: gpt-5-nano might not exist for vision yet, use 4o-mini
