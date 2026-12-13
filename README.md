@@ -41,6 +41,21 @@ The diagram below illustrates the complete execution loop of the agent. It highl
 
 <img width="759" height="358" alt="network_diagram" src="https://github.com/user-attachments/assets/4bd37530-d54e-45a9-bc68-2b310c099c29" />
 
+### 🧠 Agent's Reasoning & Justification
+
+*Here is the exact output the AI Agent generated explaining its architectural decisions:*
+
+**Changes Made:**
+1. **Added a Next-Generation Firewall (NGFW):**
+   - **Positioned:** Between the ISP Router and the EdgeRouter to provide an enhanced security boundary.
+   - **Functionality:** Offers advanced threat protection features such as IDS/IPS, deep packet inspection, application control, and URL filtering.
+2. **Re-Routed Connections:**
+   - The network now follows: `ISP Router -> NGFW -> EdgeRouter -> Switch -> Computer`.
+   - This structure ensures all incoming and outgoing traffic is inspected and secured by the NGFW before entering the internal network.
+
+**Justification:**
+These adjustments align the network with industry-standard security practices, providing better protection against modern threats and attack vectors. By integrating a NGFW, the network benefits from comprehensive security features that prevent unauthorized access and mitigate potential breaches.
+
 **AI Redesigned Network:**
 
 <img width="216" height="531" alt="agent_generated_network" src="https://github.com/user-attachments/assets/673979f9-8d84-41a9-bc7f-1ff8dfd0c680" />
