@@ -32,8 +32,8 @@ The diagram below illustrates the complete execution loop of the agent. It highl
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/jarrano/Vision-Cascade-Network-Agent.git
-   cd Vision-Cascade-Network-Agent
+    git clone https://github.com/jarrano/Vision-Cascade-Network-Agent.git
+    cd Vision-Cascade-Network-Agent
 
 ## 📸 Before & After
 
