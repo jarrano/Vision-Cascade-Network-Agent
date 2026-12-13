@@ -41,6 +41,12 @@ The diagram below illustrates the complete execution loop of the agent. It highl
 
 <img width="759" height="358" alt="network_diagram" src="https://github.com/user-attachments/assets/4bd37530-d54e-45a9-bc68-2b310c099c29" />
 
+
+**AI Redesigned Network:**
+
+<img width="216" height="531" alt="agent_generated_network" src="https://github.com/user-attachments/assets/673979f9-8d84-41a9-bc7f-1ff8dfd0c680" />
+
+
 ### 🧠 Agent's Reasoning & Justification
 
 *Here is the exact output the AI Agent generated explaining its architectural decisions:*
@@ -55,7 +61,3 @@ The diagram below illustrates the complete execution loop of the agent. It highl
 
 **Justification:**
 These adjustments align the network with industry-standard security practices, providing better protection against modern threats and attack vectors. By integrating a NGFW, the network benefits from comprehensive security features that prevent unauthorized access and mitigate potential breaches.
-
-**AI Redesigned Network:**
-
-<img width="216" height="531" alt="agent_generated_network" src="https://github.com/user-attachments/assets/673979f9-8d84-41a9-bc7f-1ff8dfd0c680" />
